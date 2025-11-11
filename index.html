@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TΛTUΛ - Studio</title>
+    
+    <link rel="icon" href="https://storage.mlcdn.com/account_image/659115/logo transparentetsXTJs.png" type="image/png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Pre-loader -->
+    <div class="preloader">
+        <img src="https://storage.mlcdn.com/account_image/659115/logo transparentetsXTJs.png" alt="Logo TATUA" class="logo-loader">
+    </div>
+    
+    <!-- Cursor Personalizado -->
+    <div class="cursor"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#inicio" class="nav-logo">
+                <img src="https://storage.mlcdn.com/account_image/659115/logo transparentetsXTJs.png" alt="Logo TATUA Studio" class="nav-logo-img">
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#inicio" class="nav-link">INICIO</a></li>
+                <li class="nav-item"><a href="#galeria" class="nav-link">GALERÍA</a></li>
+                <li class="nav-item"><a href="#contacto" class="nav-link">CONTACTO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección Hero -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-content">
+                <h2 class="hero-studio-name">TΛTUΛ Studio</h2>
+                <h1 class="hero-title animate-on-load">TΛTUΛ</h1>
+                <p class="hero-subtitle animate-on-load">Estudio de Tatuaje de Autor</p>
+            </div>
+            <a href="#galeria" class="scroll-down-arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <polyline points="19 12 12 19 5 12"></polyline>
+                </svg>
+            </a>
+        </section>
+
+        <!-- Sección Galería -->
+        <section id="galeria" class="content-section">
+            <h2 class="section-title animate-on-scroll">GALERÍA</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item animate-on-scroll" data-artist="Anaïs">
+                    <img src="https://images.unsplash.com/photo-1594511942858-0081df3d523?q=80&w=1887&auto=format&fit=crop" alt="Tatuaje de realismo">
+                </div>
+                 <div class="gallery-item animate-on-scroll" data-artist="Marco">
+                    <img src="https://images.unsplash.com/photo-1617870952343-0b3917c0339d?q=80&w=1887&auto=format&fit=crop" alt="Tatuaje fine line">
+                </div>
+                <div class="gallery-item animate-on-scroll" data-artist="Clara">
+                    <img src="https://images.unsplash.com/photo-1542289637-938d71343110?q=80&w=1887&auto=format&fit=crop" alt="Tatuaje tradicional">
+                </div>
+                <div class="gallery-item animate-on-scroll" data-artist="Anaïs">
+                    <img src="https://images.unsplash.com/photo-1605305364894-f583b4b841a4?q=80&w=1887&auto=format&fit=crop" alt="Tatuaje de un lobo">
+                </div>
+                 <div class="gallery-item animate-on-scroll" data-artist="Marco">
+                    <img src="https://images.unsplash.com/photo-1598420794356-7a8a1b55a3a1?q=80&w=1887&auto=format&fit=crop" alt="Tatuaje minimalista">
+                </div>
+                <div class="gallery-item animate-on-scroll" data-artist="Clara">
+                    <img src="https://images.unsplash.com/photo-1614059045352-a083a886561f?q=80&w=1887&auto=format&fit=crop" alt="Tatuaje neotradicional">
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contacto" class="content-section">
+            <h2 class="section-title animate-on-scroll">PIDE TU CITA</h2>
+            <div class="contact-container">
+                <form class="contact-form animate-on-scroll">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder="Nombre">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder="Email">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required placeholder="Describe tu idea..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Enviar</button>
+                </form>
+                <div class="contact-info animate-on-scroll">
+                    <h3>CONTACTA DIRECTAMENTE</h3>
+                    <p>
+                        <a href="https://instagram.com/tatuaa.studio" target="_blank">Instagram: @tatuaa.studio</a>
+                    </p>
+                    <p>
+                        <a href="https://wa.me/34649358752" target="_blank">WhatsApp: +34 649 358 752</a>
+                    </p>
+                    <p>
+                        Dirección: Calle Ficticia 123, 28001 Madrid, España.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-icons">
+             <a href="https://instagram.com/tatuaa.studio" target="_blank" aria-label="Instagram">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+            </a>
+        </div>
+        <p class="copyright">&copy; 2025 TΛTUΛ Studio. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
