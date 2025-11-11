@@ -70,7 +70,6 @@ img { max-width: 100%; height: auto; display: block; }
     text-align: center; position: relative; padding: 0 1rem;
 }
 .hero-content { display: flex; flex-direction: column; align-items: center; justify-content: center; }
-
 .hero-studio-name {
     font-family: var(--font-primary); font-weight: 900;
     font-size: clamp(1.5rem, 5vw, 2.5rem);
@@ -120,6 +119,7 @@ img { max-width: 100%; height: auto; display: block; }
     width: 100%; padding: 1rem; background-color: transparent; border: none;
     border-bottom: 1.5px solid #ccc; font-family: var(--font-secondary);
     font-size: 1rem; transition: border-color 0.3s ease;
+    caret-color: transparent;
 }
 .contact-form input:focus, .contact-form textarea:focus { outline: none; border-color: var(--text-color); }
 .submit-btn {
@@ -163,4 +163,3 @@ img { max-width: 100%; height: auto; display: block; }
     .nav-link { font-size: 0.8rem; }
     .gallery-grid { columns: 1; }
 }
-@media (max-width: 480px) { .nav-menu { display: none; } }
